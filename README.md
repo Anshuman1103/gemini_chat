@@ -1,16 +1,26 @@
-# gemini_chat
+# 🚀 Gemini Chat App
 
-A new Flutter project.
+A clean and lightweight Flutter application that enables real-time AI chatting using **Google Gemini API**.  
+The app integrates **Dio** for fast and reliable HTTP communication and **DashChat 2** to render a modern chat UI.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🌟 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 💬 Chat with Google Gemini in an interactive, real-time interface  
+- ⚡ Uses **Dio** for API calls (fast, configurable, scalable)  
+- 🗨️ Clean and intuitive UI powered by **DashChat 2**  
+- 🔐 Simple and secure API integration  
+- 🤖 Ask anything — Gemini responds intelligently
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- **Flutter (Dart)**
+- **Dio** — Networking layer for Gemini API calls
+- **DashChat 2** — Chat UI library
+- **Gemini API** — AI text generation
+
+---
+
